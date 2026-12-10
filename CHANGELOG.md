@@ -4,5 +4,6 @@
 
 First public release of the unofficial OpenAI dots plugin for Navide.
 
+- Opens from its tab, with an icon, in the row at the top of the left sidebar.
 - Shows https://chatgpt.com/ in a Navide view; you sign in with your own account. Display only: no automation, no agent tools.
 - Built on `@nt-neil/navide-cloud-agent-kit` 1.0.0.
