@@ -21,7 +21,7 @@
   "devDependencies": {
     "@navide/plugin-contracts": "file:vendor/navide-plugin-contracts-1.0.0.tgz",
     "typescript": "^5.9.0",
-    "vite": "^6.4.4",
+    "vite": "^6.4.6",
     "vitest": "^3.2.7"
   },
   "navideCloudAgent": {
